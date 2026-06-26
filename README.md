@@ -23,7 +23,7 @@ le chemin logique parent → enfant propre à chaque onglet du jeu.
 
 ### En ligne
 
-> **Voir la démo : `https://<à-compléter>.github.io/<dépôt>/`**
+> **Voir la démo : https://muki72.github.io/mc-advancements-tracker/
 
 ### En local
 
