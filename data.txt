@@ -1,0 +1,1378 @@
+======================================================================
+PROGRÈS MINECRAFT 1.21.1 (JAVA) — DONNÉES COMPLÈTES
+======================================================================
+122 progrès, classés dans l'ordre logique (parent -> enfant).
+L'indentation 'Prérequis' indique le progrès qui doit précéder.
+
+Répartition : Minecraft 16 | Nether 24 | L'End 9 | Aventure 44 | Agriculture 29
+
+IMAGES : dossier /img, fichiers .png 64x64 nommés d'après l'icône.
+  -> 7 icônes sont des PLACEHOLDERS à remplacer (objets sans texture
+     plate dans les assets) : chest, decorated_pot, dragon_head, red_bed, shield, white_banner, wither_skeleton_skull.
+
+LÉGENDE Type : task = normal | goal = objectif | challenge = défi.
+======================================================================
+
+######################################################################
+#  ONGLET : MINECRAFT   (16 progrès)
+######################################################################
+
+[001] Minecraft
+      EN         : Minecraft
+      ID         : story/root
+      Onglet     : Minecraft
+      Prérequis  : — (racine)
+      Type       : task
+      Icône      : grass_block.png
+      Description: Le cœur et l'histoire du jeu
+      Méthode    : Se débloque au tout début : fabriquez un établi (table de craft).
+      Tip        : C'est la racine de l'arbre Minecraft, votre point de départ.
+
+[002] L'âge de pierre
+      EN         : Stone Age
+      ID         : story/mine_stone
+      Onglet     : Minecraft
+      Prérequis  : Minecraft
+      Type       : task
+      Icône      : wooden_pickaxe.png
+      Description: Minez de la roche avec votre nouvelle pioche.
+      Méthode    : Craftez une pioche en bois et minez un bloc de pierre pour obtenir de la roche.
+      Tip        : La pierre est juste sous la couche de terre, inutile de creuser loin.
+
+[003] Qualité supérieure
+      EN         : Getting an Upgrade
+      ID         : story/upgrade_tools
+      Onglet     : Minecraft
+      Prérequis  : L'âge de pierre
+      Type       : task
+      Icône      : stone_pickaxe.png
+      Description: Fabriquez une meilleure pioche.
+      Méthode    : Avec de la roche et des bâtons, fabriquez une pioche en pierre.
+      Tip        : La pioche en pierre permet enfin de miner le fer.
+
+[004] L'âge du fer
+      EN         : Acquire Hardware
+      ID         : story/smelt_iron
+      Onglet     : Minecraft
+      Prérequis  : Qualité supérieure
+      Type       : task
+      Icône      : iron_ingot.png
+      Description: Faites fondre du fer.
+      Méthode    : Minez du minerai de fer (pioche pierre minimum) puis faites-le fondre dans un four.
+      Tip        : Le fer est abondant entre Y=16 et Y=64, et énormément vers Y=16 et plus bas.
+
+[005] Bonne pioche !
+      EN         : Isn't It Iron Pick
+      ID         : story/iron_tools
+      Onglet     : Minecraft
+      Prérequis  : L'âge du fer
+      Type       : task
+      Icône      : iron_pickaxe.png
+      Description: Fabriquez une pioche en fer.
+      Méthode    : Fabriquez une pioche en fer (3 lingots + 2 bâtons).
+      Tip        : Obligatoire pour miner le diamant.
+
+[006] Des diamants !
+      EN         : Diamonds!
+      ID         : story/mine_diamond
+      Onglet     : Minecraft
+      Prérequis  : Bonne pioche !
+      Type       : task
+      Icône      : diamond.png
+      Description: Obtenez des diamants.
+      Méthode    : Minez du minerai de diamant avec une pioche en fer ou mieux.
+      Tip        : Optimal vers Y=-59 ; attention à la lave fréquente à cette profondeur.
+
+[007] Couvrez-moi de diamants
+      EN         : Cover Me with Diamonds
+      ID         : story/shiny_gear
+      Onglet     : Minecraft
+      Prérequis  : Des diamants !
+      Type       : task
+      Icône      : diamond_chestplate.png
+      Description: Une armure en diamant peut sauver la vie.
+      Méthode    : Équipez au moins une pièce d'armure en diamant.
+      Tip        : Un seul plastron suffit, pas besoin du set complet.
+
+[008] Enchanté !
+      EN         : Enchanter
+      ID         : story/enchant_item
+      Onglet     : Minecraft
+      Prérequis  : Des diamants !
+      Type       : task
+      Icône      : enchanted_book.png
+      Description: Enchantez un objet dans la table d'enchantement.
+      Méthode    : Enchantez un objet sur une table d'enchantement.
+      Tip        : Entourez la table de 15 bibliothèques pour débloquer le niveau 30.
+
+[009] Chaud devant !
+      EN         : Hot Stuff
+      ID         : story/lava_bucket
+      Onglet     : Minecraft
+      Prérequis  : L'âge du fer
+      Type       : task
+      Icône      : lava_bucket.png
+      Description: Remplissez un seau de lave.
+      Méthode    : Remplissez un seau (fer) en cliquant sur une source de lave.
+      Tip        : Sert directement à fabriquer l'obsidienne pour le portail.
+
+[010] Ice Bucket Challenge
+      EN         : Ice Bucket Challenge
+      ID         : story/form_obsidian
+      Onglet     : Minecraft
+      Prérequis  : Chaud devant !
+      Type       : task
+      Icône      : obsidian.png
+      Description: Obtenez un bloc d'obsidienne.
+      Méthode    : Versez de l'eau sur une source de lave pour créer de l'obsidienne, puis minez-la.
+      Tip        : Une pioche en diamant est nécessaire pour la récupérer.
+
+[011] Aller au fond des choses
+      EN         : We Need to Go Deeper
+      ID         : story/enter_the_nether
+      Onglet     : Minecraft
+      Prérequis  : Ice Bucket Challenge
+      Type       : task
+      Icône      : flint_and_steel.png
+      Description: Construisez, allumez et entrez dans un portail du Nether.
+      Méthode    : Construisez un cadre d'obsidienne (min. 4x5 = 10 blocs) et allumez-le au briquet.
+      Tip        : Astuce : on peut faire un cadre 'creux' aux coins pour économiser 4 obsidiennes.
+
+[012] Zombiologue
+      EN         : Zombie Doctor
+      ID         : story/cure_zombie_villager
+      Onglet     : Minecraft
+      Prérequis  : Aller au fond des choses
+      Type       : goal
+      Icône      : golden_apple.png
+      Description: Affaiblissez et soignez un zombie-villageois.
+      Méthode    : Affaiblissez un villageois zombie avec une potion de Faiblesse, puis donnez-lui une pomme dorée.
+      Tip        : Le splash de Faiblesse est plus simple à appliquer ; gardez-le enfermé pendant la guérison.
+
+[013] À suivre…
+      EN         : Eye Spy
+      ID         : story/follow_ender_eye
+      Onglet     : Minecraft
+      Prérequis  : Aller au fond des choses
+      Type       : task
+      Icône      : ender_eye.png
+      Description: Suivez un œil de l'Ender.
+      Méthode    : Fabriquez un œil de l'Ender (perle + poudre de Blaze) et lancez-le pour le suivre.
+      Tip        : Il pointe vers la forteresse la plus proche.
+
+[014] Fin ?
+      EN         : The End?
+      ID         : story/enter_the_end
+      Onglet     : Minecraft
+      Prérequis  : À suivre…
+      Type       : task
+      Icône      : end_stone.png
+      Description: Entrez dans le portail de l'End.
+      Méthode    : Remplissez le portail de la forteresse avec 12 yeux de l'Ender et sautez dedans.
+      Tip        : Certains cadres ont déjà des yeux placés : vérifiez avant d'en gaspiller.
+
+[015] Un corps d'acier
+      EN         : Suit Up
+      ID         : story/obtain_armor
+      Onglet     : Minecraft
+      Prérequis  : L'âge du fer
+      Type       : task
+      Icône      : iron_chestplate.png
+      Description: Fabriquez une pièce d'armure en fer.
+      Méthode    : Équipez n'importe quelle pièce d'armure dans un slot d'armure.
+      Tip        : Le cuir suffit pour valider très tôt.
+
+[016] Pas aujourd'hui, merci
+      EN         : Not Today, Thank You
+      ID         : story/deflect_arrow
+      Onglet     : Minecraft
+      Prérequis  : Un corps d'acier
+      Type       : task
+      Icône      : shield.png   [PLACEHOLDER à remplacer]
+      Description: Parez un projectile avec un bouclier.
+      Méthode    : Bloquez une flèche (ou un projectile) avec un bouclier levé.
+      Tip        : Tenez le clic droit face à un squelette et laissez-le tirer.
+
+######################################################################
+#  ONGLET : NETHER   (24 progrès)
+######################################################################
+
+[017] Nether
+      EN         : Nether
+      ID         : nether/root
+      Onglet     : Nether
+      Prérequis  : — (racine)
+      Type       : task
+      Icône      : red_nether_bricks.png
+      Description: Bienvenue en enfer
+      Méthode    : Entrez dans le Nether.
+      Tip        : Toutes les branches partent d'ici.
+
+[018] Bateau sur pattes
+      EN         : This Boat Has Legs
+      ID         : nether/ride_strider
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : warped_fungus_on_a_stick.png
+      Description: Chevauchez et dirigez un arpenteur avec un champignon biscornu sur un bâton.
+      Méthode    : Mettez une selle sur un Strider et dirigez-le avec un champignon biscornu au bout d'une canne.
+      Tip        : Indispensable pour traverser les mers de lave en sécurité.
+
+[019] Comme chez soi
+      EN         : Feels Like Home
+      ID         : nether/ride_strider_in_overworld_lava
+      Onglet     : Nether
+      Prérequis  : Bateau sur pattes
+      Type       : task
+      Icône      : warped_fungus_on_a_stick.png
+      Description: Emmenez un arpenteur faire une loooongue balade sur un lac de lave de la Surface.
+      Méthode    : Amenez un Strider dans l'Overworld et chevauchez-le sur un long trajet de lave (~50 blocs).
+      Tip        : Utilisez une laisse pour le faire passer par le portail.
+
+[020] Voyage au bout de l'enfer
+      EN         : Hot Tourist Destinations
+      ID         : nether/explore_nether
+      Onglet     : Nether
+      Prérequis  : Bateau sur pattes
+      Type       : challenge
+      Icône      : netherite_boots.png
+      Description: Explorez tous les biomes du Nether.
+      Méthode    : Visitez les 5 biomes du Nether : Terres, Forêt écarlate, Forêt biscornue, Vallée de sable des âmes, Deltas de basalte.
+      Tip        : Une boussole de Pierre d'aimantation aide à ne pas se perdre.
+
+[021] Bling-bling
+      EN         : Oh Shiny
+      ID         : nether/distract_piglin
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : gold_ingot.png
+      Description: Distrayez un Piglin avec de l'or.
+      Méthode    : Troquez avec un piglin en lui donnant (ou jetant) un lingot d'or.
+      Tip        : Portez une pièce d'armure en or pour qu'ils ne vous attaquent pas.
+
+[022] Bulle du sous-espace
+      EN         : Subspace Bubble
+      ID         : nether/fast_travel
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : challenge
+      Icône      : map.png
+      Description: Utilisez le Nether pour parcourir 7 kilomètres à la Surface.
+      Méthode    : Parcourez 7 blocs dans l'Overworld en vous déplaçant dans le Nether (ratio 1:8).
+      Tip        : 1 bloc dans le Nether = 8 dans l'Overworld : idéal pour les voyages longue distance.
+
+[023] Caché dans les profondeurs
+      EN         : Hidden in the Depths
+      ID         : nether/obtain_ancient_debris
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : ancient_debris.png
+      Description: Obtenez des débris antiques.
+      Méthode    : Minez des débris antiques avec une pioche en diamant.
+      Tip        : Optimal vers Y=15 ; le minage par lits de TNT ou par tunnels est efficace.
+
+[024] Couvrez-moi de débris
+      EN         : Cover Me in Debris
+      ID         : nether/netherite_armor
+      Onglet     : Nether
+      Prérequis  : Caché dans les profondeurs
+      Type       : challenge
+      Icône      : netherite_chestplate.png
+      Description: Obtenez une armure complète en Netherite.
+      Méthode    : Équipez les 4 pièces d'une armure en Netherite.
+      Tip        : Améliorez l'armure diamant via modèle de forge + lingot de Netherite.
+
+[025] Le Petit Poucet
+      EN         : Country Lode, Take Me Home
+      ID         : nether/use_lodestone
+      Onglet     : Nether
+      Prérequis  : Caché dans les profondeurs
+      Type       : task
+      Icône      : lodestone.png
+      Description: Utilisez une boussole sur un bloc de magnétite.
+      Méthode    : Utilisez une boussole sur une pierre d'aimantation.
+      Tip        : La boussole pointera ensuite toujours vers cette pierre, même au Nether/End.
+
+[026] Le bon vieux temps
+      EN         : Those Were the Days
+      ID         : nether/find_bastion
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : polished_blackstone_bricks.png
+      Description: Entrez dans les vestiges d'un bastion.
+      Méthode    : Entrez dans un reste de bastion.
+      Tip        : Structure dorée massive ; méfiez-vous des piglins hostiles si vous n'avez pas d'or équipé.
+
+[027] De vraies têtes de cochon
+      EN         : War Pigs
+      ID         : nether/loot_bastion
+      Onglet     : Nether
+      Prérequis  : Le bon vieux temps
+      Type       : task
+      Icône      : chest.png   [PLACEHOLDER à remplacer]
+      Description: Pillez un coffre dans les vestiges d'un bastion.
+      Méthode    : Ouvrez un coffre à butin à l'intérieur d'un bastion.
+      Tip        : Le 'pont' du bastion contient les meilleurs coffres mais beaucoup de piglins brutes.
+
+[028] Qui a coupé un oignon ?
+      EN         : Who is Cutting Onions?
+      ID         : nether/obtain_crying_obsidian
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : crying_obsidian.png
+      Description: Obtenez un bloc d'obsidienne pleureuse.
+      Méthode    : Obtenez de l'obsidienne pleureuse, le plus souvent par troc avec un piglin.
+      Tip        : Sert à fabriquer l'ancre de réapparition et les portails endommagés.
+
+[029] Pas tout à fait "neuf" vies
+      EN         : Not Quite "Nine" Lives
+      ID         : nether/charge_respawn_anchor
+      Onglet     : Nether
+      Prérequis  : Qui a coupé un oignon ?
+      Type       : task
+      Icône      : respawn_anchor.png
+      Description: Chargez une ancre de réapparition à son maximum.
+      Méthode    : Chargez une ancre de réapparition au maximum (3 charges de Pierre lumineuse).
+      Tip        : Permet de réapparaître dans le Nether ; attention, elle explose dans l'Overworld.
+
+[030] Retour à l'envoyeur
+      EN         : Return to Sender
+      ID         : nether/return_to_sender
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : challenge
+      Icône      : fire_charge.png
+      Description: Détruisez un Ghast avec une boule de feu.
+      Méthode    : Tuez un Ghast en lui renvoyant sa propre boule de feu (en la frappant).
+      Tip        : Visez la boule en mêlée ou avec une flèche au bon timing.
+
+[031] Alliance instable
+      EN         : Uneasy Alliance
+      ID         : nether/uneasy_alliance
+      Onglet     : Nether
+      Prérequis  : Retour à l'envoyeur
+      Type       : challenge
+      Icône      : ghast_tear.png
+      Description: Sauvez un Ghast du Nether, amenez-le en toute sécurité à la Surface... puis tuez-le.
+      Méthode    : Sauvez un Ghast du Nether, ramenez-le vivant dans l'Overworld, puis tuez-le là-bas.
+      Tip        : Le plus dur : le transporter dans une 'cage' poussée ou via portail sans qu'il meure.
+
+[032] Une terrible forteresse
+      EN         : A Terrible Fortress
+      ID         : nether/find_fortress
+      Onglet     : Nether
+      Prérequis  : Nether
+      Type       : task
+      Icône      : nether_bricks.png
+      Description: Découvrez une forteresse du Nether.
+      Méthode    : Entrez dans une forteresse du Nether.
+      Tip        : Seul endroit pour les Blazes et la mousse de Wither (têtes de wither squelette).
+
+[033] Dans le feu de l'action
+      EN         : Into Fire
+      ID         : nether/obtain_blaze_rod
+      Onglet     : Nether
+      Prérequis  : Une terrible forteresse
+      Type       : task
+      Icône      : blaze_rod.png
+      Description: Récupérez un bâton de Blaze.
+      Méthode    : Tuez un Blaze et ramassez un bâton de Blaze.
+      Tip        : Source de poudre de Blaze (yeux de l'Ender + potions).
+
+[034] Apprenti chimiste
+      EN         : Local Brewery
+      ID         : nether/brew_potion
+      Onglet     : Nether
+      Prérequis  : Dans le feu de l'action
+      Type       : task
+      Icône      : potion.png
+      Description: Concoctez une potion.
+      Méthode    : Brassez une potion dans un alambic.
+      Tip        : Une verrue du Nether sur une fiole d'eau donne la potion 'maladroite' de base.
+
+[035] Mélanges dangereux
+      EN         : A Furious Cocktail
+      ID         : nether/all_potions
+      Onglet     : Nether
+      Prérequis  : Apprenti chimiste
+      Type       : challenge
+      Icône      : milk_bucket.png
+      Description: Appliquez sur vous-même tous les effets de potions en même temps.
+      Méthode    : Ayez simultanément tous les effets possibles via potions (Force, Vitesse, Résistance au feu, Saut, etc.).
+      Tip        : Préparez toutes les potions à l'avance et buvez-les en rafale ; les flèches et l'aura d'Ailes de dragon aident.
+
+[036] Comment en est-on arrivé là ?
+      EN         : How Did We Get Here?
+      ID         : nether/all_effects
+      Onglet     : Nether
+      Prérequis  : Mélanges dangereux
+      Type       : challenge
+      Icône      : bucket.png
+      Description: Appliquez sur vous-même tous les effets en même temps.
+      Méthode    : Ayez TOUS les effets de statut du jeu actifs en même temps (~30+, y compris Mauvais présage, Héros du village, etc.).
+      Tip        : Le plus dur du jeu : nécessite gâteau effrayant, lait à éviter, et un timing précis sur les effets courts.
+
+[037] Qu'on lui coupe la tête !
+      EN         : Spooky Scary Skeleton
+      ID         : nether/get_wither_skull
+      Onglet     : Nether
+      Prérequis  : Une terrible forteresse
+      Type       : task
+      Icône      : wither_skeleton_skull.png   [PLACEHOLDER à remplacer]
+      Description: Obtenez un crâne de Wither squelette.
+      Méthode    : Obtenez une tête de wither squelette (drop rare en le tuant).
+      Tip        : ~2,5% de drop ; l'enchantement Butin augmente les chances.
+
+[038] Les Witherables
+      EN         : Withering Heights
+      ID         : nether/summon_wither
+      Onglet     : Nether
+      Prérequis  : Qu'on lui coupe la tête !
+      Type       : task
+      Icône      : nether_star.png
+      Description: Invoquez le Wither.
+      Méthode    : Invoquez le Wither : 4 blocs de sable des âmes en T + 3 têtes de wither squelette au sommet.
+      Tip        : Invoquez-le sous terre ou dans une boîte d'obsidienne pour limiter les dégâts.
+
+[039] Fais ta balise
+      EN         : Bring Home the Beacon
+      ID         : nether/create_beacon
+      Onglet     : Nether
+      Prérequis  : Les Witherables
+      Type       : task
+      Icône      : beacon.png
+      Description: Construisez et placez une balise.
+      Méthode    : Construisez et activez une balise (étoile du Nether + verre + obsidienne) sur une pyramide de minerai.
+      Tip        : L'étoile du Nether vient du Wither.
+
+[040] Phare à On
+      EN         : Beaconator
+      ID         : nether/create_full_beacon
+      Onglet     : Nether
+      Prérequis  : Fais ta balise
+      Type       : goal
+      Icône      : beacon.png
+      Description: Portez une balise à sa pleine puissance.
+      Méthode    : Alimentez une balise à pleine puissance avec une pyramide de 4 niveaux (164 blocs).
+      Tip        : Fer/or/diamant/émeraude/Netherite : n'importe lequel fonctionne pour la base.
+
+######################################################################
+#  ONGLET : L'END   (9 progrès)
+######################################################################
+
+[041] L'End
+      EN         : The End
+      ID         : end/root
+      Onglet     : The End
+      Prérequis  : — (racine)
+      Type       : task
+      Icône      : end_stone.png
+      Description: Est-ce vraiment la fin ?
+      Méthode    : Entrez dans l'End.
+      Tip        : Préparez des blocs et de quoi gérer le vide avant d'y aller.
+
+[042] Libérez l'End !
+      EN         : Free the End
+      ID         : end/kill_dragon
+      Onglet     : The End
+      Prérequis  : L'End
+      Type       : task
+      Icône      : dragon_head.png   [PLACEHOLDER à remplacer]
+      Description: Tuez le dragon. Bonne chance !
+      Méthode    : Tuez le dragon de l'Ender.
+      Tip        : Détruisez d'abord les cristaux sur les piliers d'obsidienne (arc / perles).
+
+[043] Escapade à distance
+      EN         : Remote Getaway
+      ID         : end/enter_end_gateway
+      Onglet     : The End
+      Prérequis  : Libérez l'End !
+      Type       : task
+      Icône      : ender_pearl.png
+      Description: Échappez-vous de l'île.
+      Méthode    : Passez par un portail de passerelle de l'End (lancez une perle de l'Ender dedans).
+      Tip        : Ces portails apparaissent après avoir tué le dragon et mènent aux îles extérieures.
+
+[044] Les mystérieuses cités de l'End
+      EN         : The City at the End of the Game
+      ID         : end/find_end_city
+      Onglet     : The End
+      Prérequis  : Escapade à distance
+      Type       : task
+      Icône      : purpur_block.png
+      Description: Allez-y, que pourrait-il vous arriver ?
+      Méthode    : Entrez dans une cité de l'End.
+      Tip        : Sur les îles extérieures ; cherchez les hautes tours violettes.
+
+[045] Superbe panorama
+      EN         : Great View From Up Here
+      ID         : end/levitate
+      Onglet     : The End
+      Prérequis  : Les mystérieuses cités de l'End
+      Type       : challenge
+      Icône      : shulker_shell.png
+      Description: Lévitez à 50 blocs de hauteur après l'attaque d'un Shulker.
+      Méthode    : Faites-vous léviter sur 50 blocs grâce au tir d'un Shulker.
+      Tip        : Laissez-vous toucher près d'une tour, puis montez le long pendant la lévitation.
+
+[046] Vers l'infini et au-delà
+      EN         : Sky's the Limit
+      ID         : end/elytra
+      Onglet     : The End
+      Prérequis  : Les mystérieuses cités de l'End
+      Type       : goal
+      Icône      : elytra.png
+      Description: Trouvez des élytres.
+      Méthode    : Trouvez et équipez une paire d'élytres.
+      Tip        : Dans le navire flottant d'une cité de l'End, gardé par un Shulker.
+
+[047] La nouvelle génération
+      EN         : The Next Generation
+      ID         : end/dragon_egg
+      Onglet     : The End
+      Prérequis  : Libérez l'End !
+      Type       : goal
+      Icône      : dragon_egg.png
+      Description: Tenez l'œuf de dragon.
+      Méthode    : Récupérez l'œuf du dragon après sa mort.
+      Tip        : Il se téléporte si on le frappe : poussez-le avec un piston ou cassez le bloc sous lui sur une torche.
+
+[048] Un air de déjà vu...
+      EN         : The End... Again...
+      ID         : end/respawn_dragon
+      Onglet     : The End
+      Prérequis  : Libérez l'End !
+      Type       : goal
+      Icône      : end_crystal.png
+      Description: Faites réapparaître l'Ender Dragon.
+      Méthode    : Faites réapparaître le dragon en posant 4 cristaux de l'End autour du portail de sortie.
+      Tip        : Permet aussi de farmer plus d'écailles/souffle de dragon.
+
+[049] À bout de souffle
+      EN         : You Need a Mint
+      ID         : end/dragon_breath
+      Onglet     : The End
+      Prérequis  : Libérez l'End !
+      Type       : goal
+      Icône      : dragon_breath.png
+      Description: Récupérez du souffle de dragon dans une fiole.
+      Méthode    : Récupérez le souffle du dragon dans une fiole en verre, dans son nuage d'attaque.
+      Tip        : Ingrédient des potions persistantes.
+
+######################################################################
+#  ONGLET : AVENTURE   (44 progrès)
+######################################################################
+
+[050] Aventure
+      EN         : Adventure
+      ID         : adventure/root
+      Onglet     : Adventure
+      Prérequis  : — (racine)
+      Type       : task
+      Icône      : map.png
+      Description: Aventure, exploration et combat
+      Méthode    : Tuez une entité, ou faites-vous tuer par une entité.
+      Tip        : Racine de l'onglet Aventure.
+
+[051] Adjugé, vendu !
+      EN         : What a Deal!
+      ID         : adventure/trade
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : emerald.png
+      Description: Commercez avec un villageois.
+      Méthode    : Commercez avec un villageois.
+      Tip        : Un fermier débutant achète facilement du blé ou des cultures.
+
+[052] Agent de sécurité
+      EN         : Hired Help
+      ID         : adventure/summon_iron_golem
+      Onglet     : Adventure
+      Prérequis  : Adjugé, vendu !
+      Type       : goal
+      Icône      : carved_pumpkin.png
+      Description: Invoquez un golem de fer pour défendre un village.
+      Méthode    : Invoquez un golem de fer (4 blocs de fer en T + citrouille taillée au sommet).
+      Tip        : Pratique pour défendre un village ou farmer du fer.
+
+[053] Un commerce à la hauteur
+      EN         : Star Trader
+      ID         : adventure/trade_at_world_height
+      Onglet     : Adventure
+      Prérequis  : Adjugé, vendu !
+      Type       : task
+      Icône      : emerald.png
+      Description: Commercez avec un villageois à la hauteur maximale de construction.
+      Méthode    : Commercez avec un villageois tout en haut (Y=319) ou tout en bas du monde.
+      Tip        : Montez le villageois dans une 'tour' avec des bateaux ou des échelles.
+
+[054] Atterrissage en douceur
+      EN         : Sticky Situation
+      ID         : adventure/honey_block_slide
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : honey_block.png
+      Description: Sautez contre un bloc de miel pour ralentir votre chute.
+      Méthode    : Glissez le long d'un mur de blocs de miel pour amortir une chute.
+      Tip        : Annule les dégâts de chute, peu importe la hauteur.
+
+[055] Bonne nuit les petits
+      EN         : Sweet Dreams
+      ID         : adventure/sleep_in_bed
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : red_bed.png   [PLACEHOLDER à remplacer]
+      Description: Dormez dans un lit pour changer votre point de réapparition.
+      Méthode    : Dormez dans un lit pour changer votre point de réapparition.
+      Tip        : Impossible au Nether/End (le lit explose).
+
+[056] La mélodie du bonheur
+      EN         : Sound of Music
+      ID         : adventure/play_jukebox_in_meadows
+      Onglet     : Adventure
+      Prérequis  : Bonne nuit les petits
+      Type       : task
+      Icône      : jukebox.png
+      Description: Donnez vie aux prairies avec la mélodie d'un jukebox.
+      Méthode    : Faites jouer un disque dans un juke-box, dans le biome Prairie.
+      Tip        : Les Prairies sont en montagne ; le disque sort souvent des donjons.
+
+[057] Léger comme un lapin
+      EN         : Light as a Rabbit
+      ID         : adventure/walk_on_powder_snow_with_leather_boots
+      Onglet     : Adventure
+      Prérequis  : Bonne nuit les petits
+      Type       : task
+      Icône      : leather_boots.png
+      Description: Marchez sur de la neige poudreuse... sans vous y enfoncer.
+      Méthode    : Marchez sur de la neige poudreuse en portant des bottes en cuir, sans vous enfoncer.
+      Tip        : Ramassez la neige poudreuse avec un chaudron dans les pics enneigés.
+
+[058] Partons à l'aventure !
+      EN         : Adventuring Time
+      ID         : adventure/adventuring_time
+      Onglet     : Adventure
+      Prérequis  : Bonne nuit les petits
+      Type       : challenge
+      Icône      : diamond_boots.png
+      Description: Découvrez tous les biomes.
+      Méthode    : Visitez tous les biomes répertoriés (une cinquantaine).
+      Tip        : Le plus long : tenez une liste à jour ; F3 affiche le biome courant.
+
+[059] Chasseur de monstres
+      EN         : Monster Hunter
+      ID         : adventure/kill_a_mob
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : iron_sword.png
+      Description: Tuez n'importe quelle créature hostile.
+      Méthode    : Tuez un monstre hostile.
+      Tip        : N'importe quel zombie/squelette de nuit fait l'affaire.
+
+[060] Aux frontières de la mort
+      EN         : Postmortal
+      ID         : adventure/totem_of_undying
+      Onglet     : Adventure
+      Prérequis  : Chasseur de monstres
+      Type       : goal
+      Icône      : totem_of_undying.png
+      Description: Utilisez un totem d'immortalité pour tromper la mort.
+      Méthode    : Survivez à une mort grâce à un totem d'immortalité tenu en main.
+      Tip        : Les totems tombent des Évocateurs (manoirs / raids).
+
+[061] Dans la ligne de mire
+      EN         : Take Aim
+      ID         : adventure/shoot_arrow
+      Onglet     : Adventure
+      Prérequis  : Chasseur de monstres
+      Type       : task
+      Icône      : bow.png
+      Description: Tirez sur quelque chose avec une flèche.
+      Méthode    : Touchez une créature avec une flèche tirée à l'arc ou à l'arbalète.
+      Tip        : Un simple zombie suffit comme cible.
+
+[062] Dans le mille !
+      EN         : Bullseye
+      ID         : adventure/bullseye
+      Onglet     : Adventure
+      Prérequis  : Dans la ligne de mire
+      Type       : challenge
+      Icône      : target.png
+      Description: Touchez le centre d'une cible à au moins 30 mètres de distance.
+      Méthode    : Touchez le centre exact d'un bloc-cible à 30 blocs ou plus de distance.
+      Tip        : Le centre émet le signal redstone maximal (15).
+
+[063] Duel de snipers
+      EN         : Sniper Duel
+      ID         : adventure/sniper_duel
+      Onglet     : Adventure
+      Prérequis  : Dans la ligne de mire
+      Type       : challenge
+      Icône      : arrow.png
+      Description: Tuez un squelette à au moins 50 mètres de distance.
+      Méthode    : Tuez un squelette à au moins 50 blocs de distance.
+      Tip        : Visez en cloche à l'arc, ou utilisez Puissance pour la portée.
+
+[064] Monstres chassés
+      EN         : Monsters Hunted
+      ID         : adventure/kill_all_mobs
+      Onglet     : Adventure
+      Prérequis  : Chasseur de monstres
+      Type       : challenge
+      Icône      : diamond_sword.png
+      Description: Tuez au moins une fois chaque créature hostile.
+      Méthode    : Tuez au moins un exemplaire de chaque monstre hostile du jeu (~34).
+      Tip        : Tenez une checklist ; les rares (Endermite, Phantom, mobs du Nether) sont à ne pas oublier.
+
+[065] Propagation
+      EN         : It Spreads
+      ID         : adventure/kill_mob_near_sculk_catalyst
+      Onglet     : Adventure
+      Prérequis  : Chasseur de monstres
+      Type       : challenge
+      Icône      : sculk_catalyst.png
+      Description: Tuez une créature à proximité d'un catalyseur de sculk.
+      Méthode    : Tuez un monstre près d'un catalyseur sculk pour qu'il génère du sculk.
+      Tip        : On trouve les catalyseurs dans les Villes anciennes (Deep Dark).
+
+[066] Une blague tombée à l'eau
+      EN         : A Throwaway Joke
+      ID         : adventure/throw_trident
+      Onglet     : Adventure
+      Prérequis  : Chasseur de monstres
+      Type       : task
+      Icône      : trident.png
+      Description: Lancez un trident sur quelque chose.
+Remarque : lancer votre seule arme n'est pas une bonne idée.
+      Méthode    : Lancez un trident.
+      Tip        : Le simple fait de le jeter valide ; mieux vaut viser une cible pour le récupérer.
+
+[067] Coup de foudre
+      EN         : Very Very Frightening
+      ID         : adventure/very_very_frightening
+      Onglet     : Adventure
+      Prérequis  : Une blague tombée à l'eau
+      Type       : task
+      Icône      : trident.png
+      Description: Frappez un villageois avec la foudre.
+      Méthode    : Frappez un villageois avec un trident enchanté Canalisation pendant un orage.
+      Tip        : L'enchantement n'agit que sous la pluie/orage et à ciel ouvert.
+
+[068] Est-ce un oiseau ?
+      EN         : Is It a Bird?
+      ID         : adventure/spyglass_at_parrot
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : spyglass.png
+      Description: Regardez un perroquet à travers une longue-vue.
+      Méthode    : Observez un perroquet à travers une longue-vue.
+      Tip        : Les perroquets vivent dans la jungle.
+
+[069] Est-ce une montgolfière ?
+      EN         : Is It a Balloon?
+      ID         : adventure/spyglass_at_ghast
+      Onglet     : Adventure
+      Prérequis  : Est-ce un oiseau ?
+      Type       : task
+      Icône      : spyglass.png
+      Description: Regardez un Ghast à travers une longue-vue.
+      Méthode    : Observez un Ghast à travers une longue-vue.
+      Tip        : Plus simple à faire depuis l'Overworld n'est pas possible : visez-le dans le Nether.
+
+[070] Est-ce un avion ?
+      EN         : Is It a Plane?
+      ID         : adventure/spyglass_at_dragon
+      Onglet     : Adventure
+      Prérequis  : Est-ce une montgolfière ?
+      Type       : task
+      Icône      : spyglass.png
+      Description: Regardez l'Ender Dragon à travers une longue-vue.
+      Méthode    : Observez le dragon de l'Ender à travers une longue-vue.
+      Tip        : Faites-le avant de le tuer, ou réinvoquez-le.
+
+[071] Exil volontaire
+      EN         : Voluntary Exile
+      ID         : adventure/voluntary_exile
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : white_banner.png   [PLACEHOLDER à remplacer]
+      Description: Tuez un capitaine de pillards.
+Mieux vaut rester éloigné des villages pour le moment...
+      Méthode    : Tuez un capitaine de pillards (celui qui porte une bannière de mauvais augure).
+      Tip        : Vous obtenez l'effet Mauvais présage, déclencheur de raid.
+
+[072] Héros du village
+      EN         : Hero of the Village
+      ID         : adventure/hero_of_the_village
+      Onglet     : Adventure
+      Prérequis  : Exil volontaire
+      Type       : challenge
+      Icône      : white_banner.png   [PLACEHOLDER à remplacer]
+      Description: Protégez un village d'une invasion.
+      Méthode    : Repoussez complètement un raid sur un village (gagnez toutes les vagues).
+      Tip        : Déclenchez-le en entrant dans un village avec Mauvais présage.
+
+[073] La vieille Bertha
+      EN         : Ol' Betsy
+      ID         : adventure/ol_betsy
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : crossbow.png
+      Description: Tirez à l'arbalète.
+      Méthode    : Tirez avec une arbalète.
+      Tip        : Préalable à toutes les autres réussites d'arbalète.
+
+[074] Arbalistique
+      EN         : Arbalistic
+      ID         : adventure/arbalistic
+      Onglet     : Adventure
+      Prérequis  : La vieille Bertha
+      Type       : challenge
+      Icône      : crossbow.png
+      Description: Tuez cinq créatures de types différents d'un tir d'arbalète.
+      Méthode    : Tuez 5 monstres distincts d'un seul tir d'arbalète enchantée Démultiplication.
+      Tip        : Démultiplication tire 3 flèches : alignez des mobs serrés (ex. groupe de phantoms ou squelettes).
+
+[075] C'est qui le pillard maintenant ?
+      EN         : Who's the Pillager Now?
+      ID         : adventure/whos_the_pillager_now
+      Onglet     : Adventure
+      Prérequis  : La vieille Bertha
+      Type       : task
+      Icône      : crossbow.png
+      Description: Rendez à un pillard la monnaie de sa pièce.
+      Méthode    : Tuez un pillard avec une arbalète.
+      Tip        : Renvoyez-lui simplement la monnaie pendant un raid ou un avant-poste.
+
+[076] D'une flèche deux coups
+      EN         : Two Birds, One Arrow
+      ID         : adventure/two_birds_one_arrow
+      Onglet     : Adventure
+      Prérequis  : La vieille Bertha
+      Type       : challenge
+      Icône      : crossbow.png
+      Description: Tuez deux Phantoms avec une flèche perforante.
+      Méthode    : Tuez 2 fantômes (phantoms) avec une seule flèche enchantée Perforation.
+      Tip        : Perforation traverse plusieurs cibles : attendez qu'ils s'alignent en piqué.
+
+[077] Le savoir, c'est le pouvoir
+      EN         : The Power of Books
+      ID         : adventure/read_power_of_chiseled_bookshelf
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : chiseled_bookshelf.png
+      Description: Captez le signal de puissance d'une bibliothèque sculptée en utilisant un comparateur.
+      Méthode    : Lisez le signal redstone d'une bibliothèque sculptée avec un comparateur.
+      Tip        : Placez le comparateur contre la bibliothèque ; le nombre de livres modifie le signal.
+
+[078] Mise à l'épreuve
+      EN         : Minecraft: Trial(s) Edition
+      ID         : adventure/minecraft_trials_edition
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : chiseled_tuff.png
+      Description: Mettez les pieds dans une chambre des épreuves.
+      Méthode    : Entrez dans une chambre des défis (Trial Chamber).
+      Tip        : Structures en cuivre/tuf souterraines, autour de Y=-30.
+
+[079] La clé du succès
+      EN         : Under Lock and Key
+      ID         : adventure/under_lock_and_key
+      Onglet     : Adventure
+      Prérequis  : Mise à l'épreuve
+      Type       : task
+      Icône      : trial_key.png
+      Description: Déverrouillez un coffre-fort avec une clé des épreuves.
+      Méthode    : Ouvrez un coffre-fort (vault) avec une clé d'épreuve.
+      Tip        : Les clés tombent des générateurs de monstres des chambres des défis.
+
+[080] Coffre-très-fort
+      EN         : Revaulting
+      ID         : adventure/revaulting
+      Onglet     : Adventure
+      Prérequis  : La clé du succès
+      Type       : goal
+      Icône      : ominous_trial_key.png
+      Description: Déverrouillez un coffre-fort funeste avec une clé des épreuves funeste.
+      Méthode    : Ouvrez un coffre-fort funeste avec une clé d'épreuve funeste.
+      Tip        : Activez d'abord un Présage funeste (potion/fiole) pour rendre la chambre 'ominous'.
+
+[081] Masse-âcre
+      EN         : Over-Overkill
+      ID         : adventure/overoverkill
+      Onglet     : Adventure
+      Prérequis  : Mise à l'épreuve
+      Type       : challenge
+      Icône      : mace.png
+      Description: Infligez 50 cœurs de dégâts avec un seul coup de masse.
+      Méthode    : Infligez 50 points de dégâts (25 cœurs) en un seul coup de masse.
+      Tip        : Combinez chute de haut + enchantements Fracas (Density) pour booster le coup.
+
+[082] Retour de rafale
+      EN         : Blowback
+      ID         : adventure/blowback
+      Onglet     : Adventure
+      Prérequis  : Mise à l'épreuve
+      Type       : challenge
+      Icône      : wind_charge.png
+      Description: Tuez un Breeze en lui renvoyant une charge de vent.
+      Méthode    : Tuez une Bourrasque (Breeze) avec une de ses propres charges de vent renvoyée.
+      Tip        : Frappez la charge en mêlée au bon moment pour la lui renvoyer.
+
+[083] Salto à vent
+      EN         : Who Needs Rockets?
+      ID         : adventure/who_needs_rockets
+      Onglet     : Adventure
+      Prérequis  : Mise à l'épreuve
+      Type       : task
+      Icône      : wind_charge.png
+      Description: Utilisez une charge de vent pour vous propulser de 8 blocs vers le haut.
+      Méthode    : Élevez-vous de 8 blocs grâce à une charge de vent.
+      Tip        : Lancez-la à vos pieds en sautant ; un cratère/trou amplifie l'effet.
+
+[084] Éclaircir sa lanterne
+      EN         : Lighten Up
+      ID         : adventure/lighten_up
+      Onglet     : Adventure
+      Prérequis  : Mise à l'épreuve
+      Type       : task
+      Icône      : copper_bulb.png
+      Description: Décapez une ampoule en cuivre avec une hache pour la rendre plus lumineuse.
+      Méthode    : Décapez une lanterne en cuivre oxydée avec une hache pour la faire briller à nouveau.
+      Tip        : Les lanternes en cuivre s'oxydent avec le temps, comme les blocs de cuivre.
+
+[085] Motif de jalousie
+      EN         : Crafting a New Look
+      ID         : adventure/trim_with_any_armor_pattern
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : dune_armor_trim_smithing_template.png
+      Description: Fabriquez une pièce d'armure ornée en utilisant une table de forge.
+      Méthode    : Appliquez un liseré (trim) à une pièce d'armure via la table de forge.
+      Tip        : Il faut un modèle de forge, l'armure et un matériau (fer, or, diamant...).
+
+[086] La classe de la cuirasse
+      EN         : Smithing with Style
+      ID         : adventure/trim_with_all_exclusive_armor_patterns
+      Onglet     : Adventure
+      Prérequis  : Motif de jalousie
+      Type       : challenge
+      Icône      : silence_armor_trim_smithing_template.png
+      Description: Appliquez ces modèles de forge au moins une fois : des tours, des groins, des côtes, des abîmes, du silence, des Vex, des marées et des éclaireurs.
+      Méthode    : Appliquez les 8 liserés 'exclusifs' (Flèche, Groin, Côte, Gardien, Silence, Vex, Marée, Éclaireur).
+      Tip        : Chaque modèle vient d'une structure précise : manoir, avant-poste, monument, ruines, etc.
+
+[087] Méta-fabrication
+      EN         : Crafters Crafting Crafters
+      ID         : adventure/crafters_crafting_crafters
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : crafter.png
+      Description: Assistez à la fabrication d'un fabricateur par un fabricateur.
+      Méthode    : Faites fabriquer un Façonneur (Crafter) par un autre Façonneur automatisé.
+      Tip        : Alimentez un Crafter en redstone avec les 9 ingrédients d'un Crafter.
+
+[088] Sa place est dans un musée
+      EN         : Respecting the Remnants
+      ID         : adventure/salvage_sherd
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : brush.png
+      Description: Brossez un bloc suspect pour obtenir un tesson de poterie.
+      Méthode    : Récupérez un fragment de poterie en brossant un bloc suspect (sable/gravier).
+      Tip        : On en trouve dans les fouilles archéologiques (ruines du désert, ruines englouties).
+
+[089] Le passé recomposé
+      EN         : Careful Restoration
+      ID         : adventure/craft_decorated_pot_using_only_sherds
+      Onglet     : Adventure
+      Prérequis  : Sa place est dans un musée
+      Type       : task
+      Icône      : decorated_pot.png   [PLACEHOLDER à remplacer]
+      Description: Fabriquez un vase décoré à partir de quatre tessons de poterie.
+      Méthode    : Fabriquez une jarre décorée avec 4 fragments de poterie (aucune brique).
+      Tip        : Les 4 faces afficheront chacune leur motif.
+
+[090] Sans un bruit
+      EN         : Sneak 100
+      ID         : adventure/avoid_vibration
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : sculk_sensor.png
+      Description: Faufilez-vous près d'un capteur sculk ou d'un Warden pour éviter qu'il ne vous détecte.
+      Méthode    : Accroupissez-vous pour passer près d'un capteur sculk / Warden sans déclencher de vibration.
+      Tip        : S'accroupir supprime le bruit de vos pas.
+
+[091] Sous haute tension
+      EN         : Surge Protector
+      ID         : adventure/lightning_rod_with_villager_no_fire
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : lightning_rod.png
+      Description: Protégez un villageois d'une décharge électrique indésirable sans déclencher d'incendie.
+      Méthode    : Détournez la foudre d'un villageois avec un paratonnerre, sans provoquer d'incendie.
+      Tip        : Difficulté en Paisible/Normal change peu : il faut juste qu'aucun feu ne démarre.
+
+[092] Tatou compris !
+      EN         : Isn't It Scute?
+      ID         : adventure/brush_armadillo
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : armadillo_scute.png
+      Description: Obtenez des écailles d'un tatou en le brossant.
+      Méthode    : Brossez un tatou pour récupérer une écaille de tatou.
+      Tip        : Les écailles servent à l'armure de loup et à sa réparation.
+
+[093] Tombé du ciel
+      EN         : Caves & Cliffs
+      ID         : adventure/fall_from_world_height
+      Onglet     : Adventure
+      Prérequis  : Aventure
+      Type       : task
+      Icône      : water_bucket.png
+      Description: Survivez à une chute du point le plus haut du monde (à la limite de construction) au point le plus bas.
+      Méthode    : Tombez du sommet du monde (limite haute) jusqu'tout en bas et survivez.
+      Tip        : Combinez avec un bloc de miel ou de l'eau en bas pour amortir.
+
+######################################################################
+#  ONGLET : AGRICULTURE   (29 progrès)
+######################################################################
+
+[094] Agriculture
+      EN         : Husbandry
+      ID         : husbandry/root
+      Onglet     : Husbandry
+      Prérequis  : — (racine)
+      Type       : task
+      Icône      : hay_block.png
+      Description: Le monde est plein d'amis et de nourriture
+      Méthode    : Mangez n'importe quel aliment.
+      Tip        : Racine de l'onglet Agriculture.
+
+[095] Adopte un têtard
+      EN         : Bukkit Bukkit
+      ID         : husbandry/tadpole_in_a_bucket
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : tadpole_bucket.png
+      Description: Attrapez un têtard avec un seau.
+      Méthode    : Attrapez un têtard dans un seau d'eau.
+      Tip        : Le biome où il grandit détermine la variante de grenouille obtenue.
+
+[096] Les trois moustiquaires
+      EN         : When the Squad Hops into Town
+      ID         : husbandry/leash_all_frog_variants
+      Onglet     : Husbandry
+      Prérequis  : Adopte un têtard
+      Type       : task
+      Icône      : lead.png
+      Description: Tenez chaque variante de grenouille en laisse.
+      Méthode    : Attachez simultanément les 3 variantes de grenouille (tempérée, froide, chaude) avec des laisses.
+      Tip        : Élevez les têtards en marais (tempérée), biome froid (froide) et Nether (chaude).
+
+[097] Par nos pouvoirs combinés !
+      EN         : With Our Powers Combined!
+      ID         : husbandry/froglights
+      Onglet     : Husbandry
+      Prérequis  : Les trois moustiquaires
+      Type       : challenge
+      Icône      : verdant_froglight.png
+      Description: Obtenez tous les types de grelampe dans votre inventaire.
+      Méthode    : Ayez les 3 lumigrenouilles (ocre, verdoyante, perle) en inventaire.
+      Tip        : Une grenouille mange un petit cube de magma et pond la lumigrenouille correspondant à sa variante.
+
+[098] Dé-miel-nagement
+      EN         : Total Beelocation
+      ID         : husbandry/silk_touch_nest
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : bee_nest.png
+      Description: Déplacez un nid d'abeilles avec trois abeilles à l'intérieur en utilisant Toucher de soie.
+      Méthode    : Déplacez une ruche ou un nid d'abeilles contenant 3 abeilles avec le Toucher de soie.
+      Tip        : Mettez-y un feu de camp dessous d'abord pour éviter de vous faire piquer.
+
+[099] Découverte olfactive
+      EN         : Smells Interesting
+      ID         : husbandry/obtain_sniffer_egg
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : sniffer_egg.png
+      Description: Obtenez un œuf de renifleur.
+      Méthode    : Obtenez un œuf de Renifleur en fouillant un bloc suspect dans des ruines englouties (réchauffées) ou en eaux chaudes.
+      Tip        : Les blocs suspects de ruines englouties chaudes peuvent en lâcher.
+
+[100] Petit casse-graine
+      EN         : Little Sniffs
+      ID         : husbandry/feed_snifflet
+      Onglet     : Husbandry
+      Prérequis  : Découverte olfactive
+      Type       : task
+      Icône      : torchflower_seeds.png
+      Description: Nourrissez un reniflet.
+      Méthode    : Nourrissez un bébé Renifleur (snifflet) avec une graine de fleur-torche.
+      Tip        : Accélère sa croissance vers l'adulte.
+
+[101] Paléobotaniste
+      EN         : Planting the Past
+      ID         : husbandry/plant_any_sniffer_seed
+      Onglet     : Husbandry
+      Prérequis  : Petit casse-graine
+      Type       : task
+      Icône      : pitcher_pod.png
+      Description: Plantez une graine déterrée par un renifleur.
+      Méthode    : Plantez une graine déterrée par un Renifleur (fleur-torche ou plante en jarre).
+      Tip        : Le Renifleur déterre les graines en fouillant un sol herbeux.
+
+[102] Flottage de chèvre
+      EN         : Whatever Floats Your Goat!
+      ID         : husbandry/ride_a_boat_with_a_goat
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : oak_boat.png
+      Description: Montez dans un bateau avec une chèvre.
+      Méthode    : Naviguez en bateau avec une chèvre embarquée.
+      Tip        : Poussez la chèvre dans le bateau, puis montez à votre tour.
+
+[103] Il y a de l'amour dans l'air
+      EN         : The Parrots and the Bats
+      ID         : husbandry/breed_an_animal
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : wheat.png
+      Description: Faites se reproduire deux animaux ensemble.
+      Méthode    : Faites se reproduire deux animaux avec leur nourriture préférée.
+      Tip        : Deux vaches + du blé, par exemple.
+
+[104] Deux par deux
+      EN         : Two by Two
+      ID         : husbandry/bred_all_animals
+      Onglet     : Husbandry
+      Prérequis  : Il y a de l'amour dans l'air
+      Type       : challenge
+      Icône      : golden_carrot.png
+      Description: Faites se reproduire au moins une fois chaque animal.
+      Méthode    : Reproduisez au moins une fois chaque espèce d'animal reproductible.
+      Tip        : Listez-les : chaque type d'aliment diffère (graines, carottes, foin, etc.).
+
+[105] J'irai butiner chez vous
+      EN         : Bee Our Guest
+      ID         : husbandry/safely_harvest_honey
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : honey_bottle.png
+      Description: Utilisez un feu de camp et une fiole pour récolter le miel d'une ruche sans provoquer les abeilles.
+      Méthode    : Récoltez du miel avec une bouteille sans énerver les abeilles.
+      Tip        : Allumez un feu de camp sous la ruche : la fumée calme les abeilles.
+
+[106] Lustrer
+      EN         : Wax On
+      ID         : husbandry/wax_on
+      Onglet     : Husbandry
+      Prérequis  : J'irai butiner chez vous
+      Type       : task
+      Icône      : honeycomb.png
+      Description: Cirez un bloc de cuivre avec un rayon de miel.
+      Méthode    : Cirez un bloc de cuivre en utilisant un rayon de miel dessus.
+      Tip        : La cire empêche l'oxydation et fige l'apparence.
+
+[107] Frotter
+      EN         : Wax Off
+      ID         : husbandry/wax_off
+      Onglet     : Husbandry
+      Prérequis  : Lustrer
+      Type       : task
+      Icône      : stone_axe.png
+      Description: Retirez la cire d'un bloc de cuivre.
+      Méthode    : Retirez la cire d'un bloc de cuivre avec une hache.
+      Tip        : Le décapage permet de relancer l'oxydation ou de changer l'état.
+
+[108] Je suis ton ami
+      EN         : You've Got a Friend in Me
+      ID         : husbandry/allay_deliver_item_to_player
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : cookie.png
+      Description: Recevez un objet apporté par un Allay.
+      Méthode    : Donnez un objet à un Allay, laissez-le ramasser les mêmes objets et vous les rapporter.
+      Tip        : Libérez un Allay des avant-postes de pillards ou des manoirs.
+
+[109] Chanson d'anniversaire
+      EN         : Birthday Song
+      ID         : husbandry/allay_deliver_cake_to_note_block
+      Onglet     : Husbandry
+      Prérequis  : Je suis ton ami
+      Type       : task
+      Icône      : note_block.png
+      Description: Faites en sorte qu'un Allay jette un gâteau vers un bloc musical.
+      Méthode    : Faites déposer un gâteau par un Allay sur un bloc de note.
+      Tip        : Donnez le gâteau à l'Allay près d'un bloc de note actif : il le déposera là.
+
+[110] Meilleurs amis pour la vie
+      EN         : Best Friends Forever
+      ID         : husbandry/tame_an_animal
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : lead.png
+      Description: Apprivoisez un animal.
+      Méthode    : Apprivoisez un animal (loup, chat, cheval, perroquet...).
+      Tip        : Os pour le loup, poisson cru pour le chat.
+
+[111] Chef de meute
+      EN         : The Whole Pack
+      ID         : husbandry/whole_pack
+      Onglet     : Husbandry
+      Prérequis  : Meilleurs amis pour la vie
+      Type       : challenge
+      Icône      : bone.png
+      Description: Apprivoisez toutes les variantes de loup.
+      Méthode    : Apprivoisez une de chaque variante de loup (9 selon le biome d'apparition).
+      Tip        : Chaque biome (taïga, forêt, neige, mesa...) a sa variante de loup.
+
+[112] Comme neuf
+      EN         : Good as New
+      ID         : husbandry/repair_wolf_armor
+      Onglet     : Husbandry
+      Prérequis  : Meilleurs amis pour la vie
+      Type       : task
+      Icône      : wolf_armor.png
+      Description: Réparez une armure pour loup endommagée avec des écailles de tatou.
+      Méthode    : Réparez une armure de loup endommagée avec des écailles de tatou.
+      Tip        : Faites-le sur le loup directement en cliquant avec les écailles.
+
+[113] Tout doux le loup
+      EN         : Shear Brilliance
+      ID         : husbandry/remove_wolf_armor
+      Onglet     : Husbandry
+      Prérequis  : Meilleurs amis pour la vie
+      Type       : task
+      Icône      : shears.png
+      Description: Retirez l'armure d'un loup en utilisant des cisailles.
+      Méthode    : Retirez l'armure d'un loup avec des cisailles.
+      Tip        : L'armure est récupérée intacte, sans blesser le loup.
+
+[114] Un chatalogue complet
+      EN         : A Complete Catalogue
+      ID         : husbandry/complete_catalogue
+      Onglet     : Husbandry
+      Prérequis  : Meilleurs amis pour la vie
+      Type       : challenge
+      Icône      : cod.png
+      Description: Apprivoisez toutes les variantes de chat !
+      Méthode    : Apprivoisez les 11 variantes de chat.
+      Tip        : 10 variantes via chats errants des villages + le chat noir des huttes de sorcière.
+
+[115] Merci pour le poisson
+      EN         : Fishy Business
+      ID         : husbandry/fishy_business
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : fishing_rod.png
+      Description: Pêchez un poisson.
+      Méthode    : Attrapez un poisson avec une canne à pêche.
+      Tip        : N'importe quel poisson compte.
+
+[116] Pêche tactique
+      EN         : Tactical Fishing
+      ID         : husbandry/tactical_fishing
+      Onglet     : Husbandry
+      Prérequis  : Merci pour le poisson
+      Type       : task
+      Icône      : pufferfish_bucket.png
+      Description: Pêchez un poisson... sans canne à pêche !
+      Méthode    : Attrapez un poisson directement avec un seau d'eau (sans canne).
+      Tip        : Fonctionne sur morue, saumon, poisson-globe et poissons tropicaux.
+
+[117] Le plus mignon des prédateurs
+      EN         : The Cutest Predator
+      ID         : husbandry/axolotl_in_a_bucket
+      Onglet     : Husbandry
+      Prérequis  : Pêche tactique
+      Type       : task
+      Icône      : axolotl_bucket.png
+      Description: Capturez un axolotl avec un seau.
+      Méthode    : Capturez un axolotl dans un seau d'eau.
+      Tip        : Les axolotls vivent dans les grottes luxuriantes, sous l'eau.
+
+[118] L'union fait la force !
+      EN         : The Healing Power of Friendship!
+      ID         : husbandry/kill_axolotl_target
+      Onglet     : Husbandry
+      Prérequis  : Le plus mignon des prédateurs
+      Type       : task
+      Icône      : tropical_fish_bucket.png
+      Description: Faites équipe avec un axolotl et gagnez un combat.
+      Méthode    : Combattez aux côtés d'un axolotl : tuez une cible aquatique pendant qu'il vous donne l'effet Régénération.
+      Tip        : L'axolotl octroie Régénération quand il aide à tuer un ennemi en mêlée aquatique.
+
+[119] Prends-en de la graine !
+      EN         : A Seedy Place
+      ID         : husbandry/plant_seed
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : wheat.png
+      Description: Plantez une graine et regardez-la pousser.
+      Méthode    : Plantez une graine sur de la terre labourée et regardez-la pousser.
+      Tip        : Blé, betterave, citrouille, melon... tout type de graine compte.
+
+[120] Sérieux dévouement
+      EN         : Serious Dedication
+      ID         : husbandry/obtain_netherite_hoe
+      Onglet     : Husbandry
+      Prérequis  : Prends-en de la graine !
+      Type       : challenge
+      Icône      : netherite_hoe.png
+      Description: Utilisez un lingot de Netherite pour améliorer une houe, puis réévaluez vos choix de vie.
+      Méthode    : Améliorez une houe en Netherite (modèle de forge + lingot de Netherite).
+      Tip        : Réussite 'clin d'œil' : c'est volontairement la pire utilisation possible d'un lingot.
+
+[121] Une alimentation équilibrée
+      EN         : A Balanced Diet
+      ID         : husbandry/balanced_diet
+      Onglet     : Husbandry
+      Prérequis  : Prends-en de la graine !
+      Type       : challenge
+      Icône      : apple.png
+      Description: Mangez tout ce qui est comestible, même si ce n'est pas bon pour vous.
+      Méthode    : Mangez tout ce qui est comestible (une quarantaine d'aliments).
+      Tip        : N'oubliez pas les plus rares : pomme dorée enchantée, ragoût suspect, gâteau effrayant, baies.
+
+[122] Une idée brillante !
+      EN         : Glow and Behold!
+      ID         : husbandry/make_a_sign_glow
+      Onglet     : Husbandry
+      Prérequis  : Agriculture
+      Type       : task
+      Icône      : glow_ink_sac.png
+      Description: Faites briller le texte de n'importe quel type de pancarte.
+      Méthode    : Rendez le texte d'une pancarte luminescent avec de l'encre de seiche luminescente.
+      Tip        : Cliquez sur la pancarte avec l'encre lumineuse (seiches luminescentes la nuit).

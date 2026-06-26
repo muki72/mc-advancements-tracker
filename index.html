@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progrès Minecraft 1.21.1</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <aside id="sidebar">
+    <h2 class="sidebar-title">Ma to-do</h2>
+    <div id="todo-list">
+      <p class="todo-empty">Ajoute des progrès depuis les cartes</p>
+    </div>
+    <div id="sidebar-footer">
+      <button id="btn-reset-all" title="Effacer toute la progression et la to-do">↺ Tout réinitialiser</button>
+    </div>
+  </aside>
+
+  <div id="confirm-modal" hidden>
+    <div id="confirm-box">
+      <p id="confirm-title">Réinitialiser la progression ?</p>
+      <p id="confirm-desc">Tous les progrès validés et la to-do seront effacés. Cette action est irréversible.</p>
+      <div id="confirm-actions">
+        <button id="confirm-cancel">Annuler</button>
+        <button id="confirm-ok">Tout effacer</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <header id="top-bar">
+      <h1>Progrès Minecraft 1.21.1</h1>
+      <div id="progress-wrap">
+        <span id="progress-count">0 / 122 validés</span>
+        <div id="progress-bar-outer"><div id="progress-bar-inner"></div></div>
+      </div>
+    </header>
+
+    <div id="viewport">
+      <div id="world"></div>
+
+      <div id="zoom-controls">
+        <button id="btn-zoom-in"  title="Zoom +">+</button>
+        <button id="btn-zoom-out" title="Zoom −">−</button>
+        <button id="btn-reset"    title="Réinitialiser la vue">⌖</button>
+      </div>
+
+      <p id="canvas-hint">Molette&nbsp;: zoom &nbsp;·&nbsp; Glisser&nbsp;: déplacer &nbsp;·&nbsp; Clic&nbsp;: valider</p>
+    </div>
+  </main>
+
+  <div id="tooltip" aria-hidden="true"></div>
+
+  <div id="error-overlay" hidden>
+    <div id="error-box">
+      <p>Ouvre ce projet via un serveur local (Live Server dans VS Code, ou WAMP) — le navigateur
+      bloque la lecture de data.txt en accès direct au fichier.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
